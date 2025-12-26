@@ -1,0 +1,5 @@
+{
+  "name": "图书批发报价助手-kabu",
+  "description": "专业图书批发报价工具，支持自动化仓库判定、加价逻辑计算及批量处理功能。",
+  "requestFramePermissions": []
+}
